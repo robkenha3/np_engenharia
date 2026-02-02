@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "202933881933",
+    "firebase_url": "https://teste-26764-default-rtdb.firebaseio.com",
+    "project_id": "teste-26764",
+    "storage_bucket": "teste-26764.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202933881933:android:de48569e02735a0c3ca004",
+        "android_client_info": {
+          "package_name": "com.example.np_engenharia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC4tGET3RojuZFd2RnIbmAL3P-VFbuDC-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

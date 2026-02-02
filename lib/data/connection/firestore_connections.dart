@@ -1,0 +1,4 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
+
+final FirebaseFirestore _connection = FirebaseFirestore.instance;
+final CollectionReference<Map<String, dynamic>> db = _connection.collection("Obras");

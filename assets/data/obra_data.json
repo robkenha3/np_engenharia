@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1deifok",
+    "nome": "obra_1",
+    "endereco": "abcd",
+    "fotos": [
+      {
+        "id": "0",
+        "url": "link_da_foto"
+      },
+      {
+        "id": "1",
+        "url": "link_da_foto"
+      }
+    ],
+    "checklists": [
+      {
+        "id": "2ewiff",
+        "descricao": "parede",
+        "status": true
+      },
+      {
+        "id": "14nfwf",
+        "descricao": "janela",
+        "status": true
+      }
+    ],
+    "statusDaObra": [
+      {
+        "aIniciar": false,
+        "emAndamento": false,
+        "paralisado": false,
+        "concluido": true
+      }
+    ]
+  },
+  {
+    "id": "342fjji",
+    "nome": "obra_2",
+    "endereco": "efgh",
+    "fotos": [
+      {
+        "id": "3",
+        "url": "link_da_foto"
+      },
+      {
+        "id": "4",
+        "url": "link_da_foto"
+      }
+    ],
+    "checklists": [
+      {
+        "id": "438tug",
+        "descricao": "tomada",
+        "status": true
+      },
+      {
+        "id": "2342hu",
+        "descricao": "azulejo",
+        "status": true
+      }
+    ],
+    "statusDaObra": [
+      {
+        "aIniciar": false,
+        "emAndamento": false,
+        "paralisado": true,
+        "concluido": false
+      }
+    ]
+  }
+]
